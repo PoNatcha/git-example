@@ -25,6 +25,7 @@ services:
       - "3306:3306"
     volumes:
       - data:/var/lib/mysql
+      - ./git-example/testmount:/var/lib/mysql/testmount.sql
   phpmyadmin:
     image: phpmyadmin/phpmyadmin:latest
     container_name: phpmyadmin
