@@ -2,6 +2,7 @@ version: '3'
 services:
   node-server:
     build: .
+    # image: osathijbem/node-server:v1
     container_name: node-server
     ports:
       - "8000:8000"
